@@ -1,0 +1,20 @@
+import React from "react";
+import FormInput from "./Components/FormInput/FormInput";
+import ResultEmpty from "./Components/ResultEmpty/ResultEmpty";
+import ResultCompleted from "./Components/ResultCompleted/ResultCompleted";
+
+const App = () => {
+  return (
+    <div>
+      <header>
+        <h1>Mortgage Calculator</h1>
+        <button className="button-reset">Clear All</button>
+      </header>
+      <FormInput />
+      <ResultEmpty />
+      <ResultCompleted />
+    </div>
+  );
+};
+
+export default App;
