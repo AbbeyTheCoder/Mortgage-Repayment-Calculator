@@ -4,30 +4,52 @@ import smallCalculator from "../../assets/images/icon-calculator.svg";
 const FormInput = () => {
   return (
     <form noValidate>
+      {/* Amount */}
       <div className="mortgage-amount">
         <label htmlFor="amount">Mortgage Amount</label>
-        <input type="text" id="amount" />
+        <div>
+          <span className="input-tag--left">$</span>
+          <input type="number" id="amount" />
+        </div>
       </div>
+      {/* Term */}
       <div className="mortgage-term">
         <label htmlFor="term">Mortgage term</label>
-        <input type="text" id="term" />
+        <div>
+          <input type="number" id="term" />{" "}
+          <span className="input-tag">years</span>
+        </div>
       </div>
+      {/* Interest */}
       <div className="mortgage-interest">
         <label htmlFor="interest-rate">Interest rate</label>
-        <input type="text" id="interest-rate" />
+        <div>
+          <input type="number" id="interest-rate" />
+          <span className="input-tag">%</span>
+        </div>
       </div>
+      {/* Type */}
       <div className="mortgage-type">
-        <div id="mortgage-type--repayment">
-          <input type="radio" name="type" value="Repayment" />
-          <label htmlFor="type">Repayment</label>
-        </div>
-        <div id="mortgage-type--interest-only">
-          <input type="radio" name="type" value="Interest only" />
-          <label htmlFor="type">Interest only</label>
-        </div>
+        <p className="input-label">Mortage Type</p>
+        {/* Repayment */}
+        <label htmlFor="repayment">
+          <input type="radio" name="type" value="Repayment" id="repayment" />
+          <span>Repayment</span>
+        </label>
+        {/* Interest only */}
+        <label htmlFor="interest-only">
+          <input
+            type="radio"
+            name="type"
+            value="Interest only"
+            id="interest-only"
+          />
+          <span>Interest only</span>
+        </label>
       </div>
+      {/* Calculate */}
       <button id="button-calculate">
-        <img src={smallCalculator} alt="" />
+        <img src={smallCalculator} alt="Click to calculate your repayments" />
         Calculate Repayments
       </button>
     </form>

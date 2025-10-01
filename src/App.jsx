@@ -2,6 +2,7 @@ import React from "react";
 import FormInput from "./Components/FormInput/FormInput";
 import ResultEmpty from "./Components/ResultEmpty/ResultEmpty";
 import ResultCompleted from "./Components/ResultCompleted/ResultCompleted";
+import "./App.css";
 
 const App = () => {
   return (
