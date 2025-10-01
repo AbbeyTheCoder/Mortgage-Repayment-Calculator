@@ -9,14 +9,14 @@ const FormInput = () => {
         <label htmlFor="amount">Mortgage Amount</label>
         <div>
           <span className="input-tag--left">$</span>
-          <input type="number" id="amount" />
+          <input type="number" id="amount" min={0} />
         </div>
       </div>
       {/* Term */}
       <div className="mortgage-term">
         <label htmlFor="term">Mortgage term</label>
         <div>
-          <input type="number" id="term" />{" "}
+          <input type="number" id="term" min={0} />{" "}
           <span className="input-tag">years</span>
         </div>
       </div>
@@ -24,7 +24,7 @@ const FormInput = () => {
       <div className="mortgage-interest">
         <label htmlFor="interest-rate">Interest rate</label>
         <div>
-          <input type="number" id="interest-rate" />
+          <input type="number" id="interest-rate" min={0} />
           <span className="input-tag">%</span>
         </div>
       </div>

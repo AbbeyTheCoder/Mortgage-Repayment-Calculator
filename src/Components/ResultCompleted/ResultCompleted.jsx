@@ -2,7 +2,7 @@ import React from "react";
 
 const ResultCompleted = () => {
   return (
-    <div>
+    <div id="result-completed">
       <h2>Your Results</h2>
       <p>
         Your results are shown below based on the information you provided. To
@@ -14,13 +14,13 @@ const ResultCompleted = () => {
         <div>
           {/* Monthly Repayments */}
           <div className="result-figure--monthly">
-            <p>Your monthly repayment</p>
-            <p>$70,000</p>
+            <p id="monthly">Your monthly repayment</p>
+            <p aria-details="monthly">$70,000</p>
           </div>
           {/* Repayment per term */}
           <div className="result-figure--term">
-            <p>Total you'll repay over the term</p>
-            <p>$700,000</p>
+            <p id="daily">Total you'll repay over the term</p>
+            <p aria-details="daily">$700,000</p>
           </div>
         </div>
       </div>

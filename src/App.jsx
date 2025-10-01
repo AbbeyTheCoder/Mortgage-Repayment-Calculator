@@ -6,15 +6,20 @@ import "./App.css";
 
 const App = () => {
   return (
-    <div>
-      <header>
-        <h1>Mortgage Calculator</h1>
-        <button className="button-reset">Clear All</button>
-      </header>
-      <FormInput />
-      <ResultEmpty />
-      <ResultCompleted />
-    </div>
+    <main>
+      <div id="left">
+        <header>
+          <h1>Mortgage Calculator</h1>
+          <button className="button-reset">Clear All</button>
+        </header>
+        <FormInput />
+      </div>
+
+      <section className="results">
+        {/* <ResultEmpty /> */}
+        <ResultCompleted />
+      </section>
+    </main>
   );
 };
 
