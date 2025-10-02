@@ -1,16 +1,46 @@
-# React + Vite
+# Mortgage Repayment Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, accessible, and responsive web app for calculating mortgage repayments. Built with React and Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Instant Mortgage Calculation:**
+  - Calculates monthly and total repayments for both Repayment and Interest Only mortgages.
+- **Accessible Form:**
+  - Full keyboard navigation, screen reader support, and live error feedback.
+- **Real-Time Validation:**
+  - After the first submit, errors are shown and updated as you type.
+- **Responsive Design:**
+  - Works great on desktop and mobile devices.
+- **Clear Results:**
+  - Results are shown in a dedicated section, with easy navigation back to the form.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+- Node.js (v16 or higher recommended)
+- npm or yarn
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Usage
+
+- Enter the mortgage amount, term (years), and interest rate.
+- Select the mortgage type (Repayment or Interest Only).
+- Click **Calculate Repayments**.
+- If any field is missing or invalid, errors will be shown and focus will move to the first error.
+- Results update instantly and are accessible to screen readers.
+
+## Accessibility
+
+- All form fields have labels and error messages are announced to assistive technology.
+- The results section uses `aria-live` for dynamic updates.
+- The "calculate repayments" link is keyboard accessible.
+- Focus automatically moves to the first error on submit.
+
+## License
+
+MIT
+
+---
+
+_Created as a modern, accessible mortgage calculator for web users of all abilities._
