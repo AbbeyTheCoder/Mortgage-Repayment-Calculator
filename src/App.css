@@ -1,9 +1,10 @@
 body {
   background-color: white;
-  margin: 20px 0px 0px 0px;
+  margin: 0px;
   min-height: 100vh;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 main {
@@ -18,10 +19,10 @@ header {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  margin-bottom: 10px;
+  margin-bottom: 25px;
 
   & h1 {
-    margin-bottom: 5px;
+    margin-block: 5px;
     color: rgb(3, 31, 54);
   }
 
@@ -49,26 +50,26 @@ input {
 form > div {
   display: flex;
   flex-direction: column;
-  gap: 10px;
 }
 input:focus {
   outline: solid thin yellowgreen;
 }
 
 /* Tags */
-div span[class|="input-tag"] {
+div span.input-tag {
   background-color: rgb(148, 197, 236);
   padding: 10px 15px;
   width: fit-content;
   border-radius: 0px 5px 5px 0px;
-  grid-area: "tag";
 }
-div span[class="input-tag--left"] {
+div span.input-tag--left {
+  background-color: rgb(148, 197, 236);
+  padding: 10px 15px;
+  width: fit-content;
   border-radius: 5px 0px 0px 5px;
-  right: initial;
 }
 /* Input type number */
-div:has(> span) {
+div:has(> span:not(.error-message)) {
   border: solid thin rgb(148, 197, 236);
   color: rgb(13, 96, 163);
   border-radius: 5px;
@@ -76,7 +77,7 @@ div:has(> span) {
 
   input {
     border-radius: 5px;
-    /* padding: 10px; */
+    padding-left: 10px;
     border: none;
     width: 100%;
     display: block;
@@ -87,8 +88,24 @@ div:has(> span) {
     }
   }
 }
+label,
+legend,
+p {
+  display: block;
+  margin: 0;
+  margin-bottom: 5px;
+  font-family: Bold;
+}
 
 /* Mortgage type */
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+legend {
+  color: rgb(2, 45, 80);
+}
 label:has(> input[type="radio"]) {
   border: solid thin rgb(148, 197, 236);
   padding: 10px;
@@ -112,10 +129,10 @@ label:has(> input[type="radio"]:checked) {
   outline: solid 3px yellowgreen;
   border: none;
 }
-
-p.input-label,
-label {
-  margin: 0;
+.mortgage-type > div {
+  display: flex;
+  gap: 3px;
+  flex-direction: column;
 }
 
 button#button-calculate {
@@ -153,7 +170,7 @@ section.results {
 
   p {
     margin: 0;
-    color: rgba(170, 165, 165, 0.521);
+    color: rgb(255 255 255 / 62%);
   }
 }
 h2 {
@@ -163,6 +180,10 @@ h2 {
 }
 
 /* Result figures */
+div#result-empty h2 {
+  text-align: center;
+  width: 100%;
+}
 div.result-figures {
   background-color: rgb(189, 192, 6);
   margin: 20px auto;
@@ -172,11 +193,11 @@ div.result-figures {
     background-color: rgb(1, 17, 27);
     padding: 10px;
     border-radius: 10px;
-    padding-inline: 50px;
+    padding-inline: 30px;
   }
 }
 div.result-figure--monthly {
-  border-bottom: solid thin black;
+  border-bottom: solid thin rgb(48, 32, 32);
   padding-block: 12px;
 
   & > p:nth-child(2) {
@@ -196,6 +217,23 @@ div.result-figure--term {
   }
 }
 
+/* ERRORS */
+span.error-message {
+  color: #ac0e0e;
+  font-size: small;
+  margin: 0px;
+  margin-top: 5px;
+}
+
+div span.input-tag-error {
+  background-color: #ac0e0e;
+  color: rgb(252 249 249);
+}
+
+div div.input-error {
+  border: solid thin #ac0e0e;
+}
+
 @media (min-width: 30rem) {
   header {
     flex-direction: row;
@@ -208,10 +246,10 @@ div.result-figure--term {
   }
 }
 
-@media (min-width: 48rem) {
+@media (min-width: 50rem) {
   body {
     background-color: aliceblue;
-    margin: 0;
+    margin-block: 30px;
   }
   div#root {
     display: flex;
